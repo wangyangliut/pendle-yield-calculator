@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pendle 收益计算器",
+  title: "汪洋Pendle 收益计算器",
   description: "Pendle PT 收益估算与市场样例",
 };
 

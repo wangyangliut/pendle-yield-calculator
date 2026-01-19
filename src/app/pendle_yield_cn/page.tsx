@@ -145,7 +145,7 @@ export default function PendleYieldCNPage() {
             </div>
             <div>
               <h1 className="text-lg font-semibold text-slate-100">
-                Pendle 收益计算器
+                汪洋Pendle 收益计算器
               </h1>
               <div className="text-sm text-slate-300">
                 本地演示版 · 适合中国用户的排版与信息密度
